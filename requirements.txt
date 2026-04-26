@@ -1,0 +1,47 @@
+# ==========================================
+# Chronicle v2.0 Dependencies
+# ==========================================
+
+# Network library to communicate with the TVMaze API and bypass ISP blocks
+requests>=2.28.0
+
+# Modern, hardware-accelerated UI framework for the dark-mode dashboard
+customtkinter>=5.0.0
+
+# Enables native OS drag-and-drop support for the Omni-Dump feature
+tkinterdnd2>=0.3.0
+
+# Compiles the Python codebase into a standalone executable (.exe)
+PyInstaller>=6.0.0
+
+
+"""
+
+The Dependency Breakdown (requirements.txt)
+requests
+
+What it does: This is the industry-standard Python library for making HTTP network calls over the internet.
+
+Why Chronicle needs it: Your core/tmdb_api.py file relies entirely on this. It acts as the "phone line" that Chronicle uses to call the TVMaze servers, bypass ISP blocks, and download the JSON data containing the official episode titles and release years.
+
+customtkinter
+
+What it does: It is a modern, hardware-accelerated UI framework built on top of Python's standard tkinter.
+
+Why Chronicle needs it: Standard Python GUIs look like they were built for Windows 95. You used customtkinter in main_gui.py to give Chronicle its sleek, dark-mode aesthetic, rounded corners, and dynamic pop-up dialog boxes.
+
+tkinterdnd2
+
+What it does: This is a specialized C++ wrapper that enables native OS drag-and-drop events inside Python applications.
+
+Why Chronicle needs it: This is the magic behind your 🌪️ Omni-Dump feature. It allows your GUI to physically catch the folder path when you drag a chaotic media folder from Windows File Explorer and drop it directly onto the app window.
+
+PyInstaller
+
+What it does: A massive compiler library that traces every single line of your code, gathers all the Python background files, and freezes them into a single machine-code file.
+
+Why Chronicle needs it: This is what your build_chronicle.bat script uses. It turns your raw Python scripts into main_gui.exe, allowing your friends to run Chronicle on their computers even if they don't have Python installed.
+
+# ==========================================
+
+"""

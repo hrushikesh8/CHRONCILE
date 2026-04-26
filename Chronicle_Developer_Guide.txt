@@ -1,0 +1,77 @@
+# 🛠️ Chronicle v2.0: Developer & Maintenance Guide
+
+This document is your permanent reference manual for maintaining, tweaking, and compiling the Chronicle engine. Keep this in your root project repository so you always have the instructions on hand without needing to remember the exact terminal commands.
+
+---
+
+## 🏗️ 1. How to Build the Executable (.exe)
+
+Whenever you make changes to the Python code and want to package it into a fresh, clickable `.exe` for Windows, follow these steps.
+
+### **The Automated Way (Recommended)**
+You already have a `build_chronicle.bat` file in your project. This is the fastest way to build the app.
+1. Open your project folder.
+2. Double-click `build_chronicle.bat`.
+3. Wait for the terminal to finish its cleanup and compilation.
+4. Your fresh executable will be waiting inside the `dist/main_gui/` folder.
+
+### **The Manual Way (If the .bat fails)**
+If you ever need to run the compilation manually from your VS Code / PowerShell terminal, use this exact PyInstaller command:
+
+pyinstaller --noconsole --icon=logo.ico --collect-all customtkinter --collect-all tkinterdnd2 main_gui.py
+
+* `--noconsole`: Hides the black background terminal when the app runs.
+* `--icon=logo.ico`: Attaches your custom logo (ensure `logo.ico` is in the folder).
+* `--collect-all`: Forces PyInstaller to grab the UI and Drag-and-Drop libraries that it sometimes misses.
+
+*Note: Always delete the old `build` and `dist` folders before running a new manual build to prevent file corruption.*
+
+---
+
+## 🗺️ 2. Project Architecture (Where things live)
+
+If you need to fix a bug or add a feature, here is your map to the codebase:
+
+* `main_gui.py`: The Face. Handles the window, buttons, drag-and-drop, and the Time Machine popup.
+* `core/file_manager.py`: The Brain. Handles the main Execute/Simulate logic, renaming rules, moving files, and writing to the Time Machine ledger (`history.csv`).
+* `core/utilities.py`: The Muscle. Contains the `flatten_directory` (Deep Scavenger) and `pack_volumes` (Volume Packer) tools.
+* `core/tmdb_api.py`: The Eyes. Talks to TVMaze to grab official episode names.
+
+---
+
+## ⚙️ 3. How to Make Minor Tweaks
+
+Here are the most common things you might want to change in the future, and exactly where to find them.
+
+### **A. Changing the App Colors or Window Size**
+* **File:** `main_gui.py`
+* **Where:** Look inside `def __init__(self, *args, **kwargs):` (around line 30).
+* **What to change:**
+  * To change the size: `self.geometry("700x750")` (e.g., change to `"800x600"`).
+  * To change the theme: `ctk.set_default_color_theme("blue")` (can be changed to `"green"` or `"dark-blue"`).
+
+### **B. Adding New File Types (e.g., .webm or .txt)**
+* **File:** `core/file_manager.py` AND `core/utilities.py`
+* **Where:** Look for the variables `video_exts` and `sub_exts` near the top of the main functions.
+* **What to change:** Add your new extension to the tuple. 
+  * Example: `video_exts = ('.mkv', '.mp4', '.avi', '.m4v', '.webm')`
+
+### **C. Changing the Junk Sweeper Rules**
+* **File:** `core/file_manager.py`
+* **Where:** Look for `junk_exts = ('.txt', '.nfo', '.url', '.ini', '.jpg', '.png')`
+* **What to change:** If you want to *keep* `.jpg` files (like poster art), simply remove `'.jpg'` from this list.
+
+### **D. Modifying the Volume Packer Folder Names**
+* **File:** `core/utilities.py`
+* **Where:** Inside `def pack_volumes`, look for the line: `folder_name = f"{show_name} S{season:02d} E{ep_start:02d}-{ep_end:02d}"`
+* **What to change:** You can adjust the text formatting here if you prefer folders to look like `[S01] E01-05` instead.
+
+---
+
+## ⏪ 4. Time Machine Maintenance
+
+The Time Machine relies completely on the `logs/history.csv` file. 
+
+**Rule of Thumb:** If the Time Machine ever breaks or says "Ledger is empty" when it shouldn't, open `logs/history.csv` in a text editor. 
+1. Ensure the very top line is EXACTLY: `Run_ID,Timestamp,Action,Source,Destination`
+2. If the file gets too large and slow (e.g., thousands of lines), you can safely delete the `history.csv` file. Chronicle will automatically generate a fresh, clean one the next time you process a folder.

@@ -1,0 +1,88 @@
+('C:\\Users\\Hrushikesh Bunni\\Downloads\\H\\PROJECTS\\CHRONICLE - The '
+ 'BingePrep Engine -TV Maze GUI\\build\\main_gui\\main_gui.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Users\\Hrushikesh Bunni\\Downloads\\H\\PROJECTS\\CHRONICLE - The '
+   'BingePrep Engine -TV Maze GUI\\build\\main_gui\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\Hrushikesh Bunni\\Downloads\\H\\PROJECTS\\CHRONICLE - The '
+   'BingePrep Engine -TV Maze GUI\\build\\main_gui\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\Hrushikesh Bunni\\Downloads\\H\\PROJECTS\\CHRONICLE - The '
+   'BingePrep Engine -TV Maze '
+   'GUI\\build\\main_gui\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\Hrushikesh Bunni\\Downloads\\H\\PROJECTS\\CHRONICLE - The '
+   'BingePrep Engine -TV Maze '
+   'GUI\\build\\main_gui\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\Hrushikesh Bunni\\Downloads\\H\\PROJECTS\\CHRONICLE - The '
+   'BingePrep Engine -TV Maze '
+   'GUI\\build\\main_gui\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\Hrushikesh Bunni\\Downloads\\H\\PROJECTS\\CHRONICLE - The '
+   'BingePrep Engine -TV Maze '
+   'GUI\\build\\main_gui\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Users\\Hrushikesh '
+   'Bunni\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\Hrushikesh '
+   'Bunni\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\Users\\Hrushikesh '
+   'Bunni\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'C:\\Users\\Hrushikesh '
+   'Bunni\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('pyi_rth_setuptools',
+   'C:\\Users\\Hrushikesh '
+   'Bunni\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_setuptools.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgres',
+   'C:\\Users\\Hrushikesh '
+   'Bunni\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgres.py',
+   'PYSOURCE'),
+  ('pyi_rth_pywintypes',
+   'C:\\Users\\Hrushikesh '
+   'Bunni\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks\\pyi_rth_pywintypes.py',
+   'PYSOURCE'),
+  ('pyi_rth_pythoncom',
+   'C:\\Users\\Hrushikesh '
+   'Bunni\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks\\pyi_rth_pythoncom.py',
+   'PYSOURCE'),
+  ('pyi_rth__tkinter',
+   'C:\\Users\\Hrushikesh '
+   'Bunni\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth__tkinter.py',
+   'PYSOURCE'),
+  ('main_gui',
+   'C:\\Users\\Hrushikesh Bunni\\Downloads\\H\\PROJECTS\\CHRONICLE - The '
+   'BingePrep Engine -TV Maze GUI\\main_gui.py',
+   'PYSOURCE')],
+ 'python311.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
